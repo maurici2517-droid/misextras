@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MisExtras</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+    <header>
+        <h1>MisExtras</h1>
+        <p>Control de días extras trabajados</p>
+    </header>
+
+    <main>
+
+        <section class="resumen">
+            <h2>Pendiente de cobrar</h2>
+            <h1 id="totalPendiente">0,00 €</h1>
+
+            <p>Días extras: <span id="totalDias">0</span></p>
+            <p>Total cobrado: <span id="totalCobrado">0,00 €</span></p>
+        </section>
+
+        <section class="registro">
+            <h2>Registrar día extra</h2>
+
+            <label for="fecha">Fecha trabajada</label>
+            <input type="date" id="fecha">
+
+            <label for="observaciones">Observaciones</label>
+            <textarea id="observaciones" placeholder="Opcional"></textarea>
+
+            <p>Importe por día: 50,00 €</p>
+
+            <button id="guardar">Registrar día extra</button>
+        </section>
+
+        <section class="historial">
+            <h2>Historial de días extras</h2>
+
+            <div id="listaRegistros"></div>
+        </section>
+
+        <button id="compartir">Compartir resumen</button>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
